@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@1,539&family=Oxanium:wght@200..800&display=swap" rel="stylesheet">
+
+    <title>Lista de pendientes</title>
+    <style>
+        body{
+            background-color: whitesmoke;
+            font-family: 'Montserrat', Oxanium, sans-serif;
+            font-style: italic;
+            padding-top: 60px;
+
+        }
+        .container{
+            max-width: 550px;
+            margin: auto;
+            background: #bcbcbc;
+            text-align: center ;
+            -webkit-box-shadow: 2px 2px 13px -4px rgba(0, 0, 0, 0.21);
+            box-shadow: 2px 2px 13px -4px rgba(0, 0, 0, 0.21);
+        }
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6{
+            font-family: 'Arial', sans-serif;
+            text-align: center;
+        }
+        a,
+        p{
+            color: navy;
+        }
+
+        .barra-superior{
+            display: flex;
+            justify-content: space-between;
+            color: white;
+            padding: 10px;
+            border-radius: 5px 5px 0 0;
+            background: linear-gradient(90deg, dodgerblue 0%, mediumblue 100%);
+            text-align: left;
+            text-style: italic;
+        }
+
+        .btn-salir {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+        .barra-inferior{
+            text-align: left;
+            color: black;
+
+        }
+
+        .envoltorio-tarea {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 20px;
+            background-color: #ffffff;
+            border-top: 1px solid rgb(225, 225, 225);
+        }
+
+        .titulo-tarea{
+            display: flex;
+        }
+
+        .titulo-tarea a {
+            text-decoration: none;
+            color: #4B5156;
+            margin-left: 10px;
+        }
+
+        .icono-tarea-completa {
+            height: 20px;
+            width: 20px;
+            background-color: rgb(105, 162, 105);
+            border-radius: 50px;
+        }
+
+        .icono-tarea-incompleta {
+            height: 20px;
+            width: 20px;
+            background-color: rgb(218, 218, 218);
+            border-radius: 50px;
+        }
+
+        .enlace-eliminar {
+            text-decoration: none;
+            font-weight: 900;
+            color: #EA4220;
+            font-size: 22px;
+            line-height: 0;
+        }
+
+        #envoltorio-agregar-buscar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px;
+        }
+        #enlace-agregar{
+            color: #ff2a00;
+            text-decoration: none;
+            font-size: 42px;
+            text-shadow: 1px 1px #008fff;
+        }
+
+input[type=text],
+        input[type=password],
+        textarea {
+            border: 1px solid #EB796F;
+            border-radius: 5px;
+            padding: 10px;
+            width: 90%;
+        }
+
+        label {
+            padding-top: 10px !important;
+            display: block;
+        }
+
+
+        .boton {
+            border: 1px solid #6f9ceb;
+            background-color: #FAFAFA;
+            color: #0059ff;
+            padding: 10px;
+            font-size: 14px;
+            border-radius: 5px;
+            cursor: pointer;
+            text-decoration: none;
+        }
+
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        {% block content %}
+
+        {% endblock content %}
+
+    </div>
+</body>
+</html>
